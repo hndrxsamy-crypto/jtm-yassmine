@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Pour mon amour ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(135deg,#ff758c,#ff7eb3);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+h1{
+margin-top:60px;
+font-size:45px;
+animation: fade 3s;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(-20px);}
+to{opacity:1;}
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+padding:40px;
+}
+
+.gallery img{
+width:100%;
+border-radius:15px;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+video{
+width:60%;
+border-radius:20px;
+margin-top:30px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.letter{
+background:white;
+color:#333;
+margin:40px auto;
+padding:40px;
+border-radius:20px;
+width:70%;
+font-size:18px;
+line-height:1.7;
+box-shadow:0 10px 40px rgba(0,0,0,0.3);
+}
+
+.heart{
+position:fixed;
+top:-10px;
+color:red;
+animation: fall linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(100vh);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Pour la femme de ma vie ❤️</h1>
+
+<h2>Nos souvenirs</h2>
+
+<div class="gallery">
+
+<img src="1.jpg">
+<img src="2.jpg">
+<img src="3.jpg">
+<img src="4.jpg">
+<img src="5.jpg">
+<img src="6.jpg">
+<img src="7.jpg">
+<img src="8.jpg">
+<img src="9.jpg">
+<img src="10.jpg">
+
+</div>
+
+<h2>Notre moment</h2>
+
+<video controls>
+<source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="letter">
+
+<h2>Une lettre pour toi 💌</h2>
+
+<p>
+Mon amour,
+
+Depuis que je t’ai rencontrée ma vie a changé.
+Tu es devenue la personne qui illumine mes journées,
+celle qui fait battre mon cœur plus fort.
+
+Chaque moment avec toi est un souvenir précieux.
+Ton sourire, ton regard, ta présence…
+tout me rappelle à quel point j’ai de la chance de t’avoir.
+
+Je veux continuer à écrire notre histoire,
+vivre encore mille moments avec toi
+et créer des souvenirs que nous n’oublierons jamais.
+
+Je t’aime plus que les mots ne peuvent le dire. ❤️
+</p>
+
+</div>
+
+<script>
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*3+2)+"s";
+heart.style.fontSize=(Math.random()*20+10)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},5000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
